@@ -1,0 +1,10 @@
+# Core scientific stack
+numpy>=1.25,<3.0
+scipy>=1.11,<2.0
+
+# EEG / IO
+mne>=1.11.0,<2.0
+h5py>=3.11,<4.0
+
+# BCI decoding utilities
+pyntbci>=1.8.3,<2.0
